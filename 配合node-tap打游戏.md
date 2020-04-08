@@ -16,3 +16,5 @@ node-tap是一款全局代理工具，如果只需要打游戏的话全局代理
 4.双击star.bat
 
 5.结束游戏后双击stop.bat，一定要通过stop.bat停止node-tap不然写进去路由表的ip不会自动删除（除非重启）
+
+--dns 127.0.0.1 --skipdns ture 这两个参数必须保留否则无法使用overture
